@@ -1,12 +1,12 @@
 package tests.ui;
 
-import baseTest.BaseTest;
+import baseTest.BaseTestUI;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.LoginPage;
 import pages.RequestLoanPage;
 
-public class RequestLoanPageTest extends BaseTest {
+public class RequestLoanPageTest extends BaseTestUI {
 
     @Test
     public void requestLoan() {

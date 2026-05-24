@@ -1,11 +1,11 @@
 package tests.ui;
 
-import baseTest.BaseTest;
+import baseTest.BaseTestUI;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.LoginPage;
 
-public class LoginPageTest extends BaseTest {
+public class LoginPageTest extends BaseTestUI {
 
     @Test
     public void LoginTest() {

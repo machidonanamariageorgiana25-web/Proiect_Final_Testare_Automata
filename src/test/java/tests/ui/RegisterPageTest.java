@@ -1,12 +1,12 @@
 package tests.ui;
 
-import baseTest.BaseTest;
+import baseTest.BaseTestUI;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.RegisterPage;
 
 //Register Test
-public class RegisterPageTest extends BaseTest {
+public class RegisterPageTest extends BaseTestUI {
 
     @Test(priority = 1)
     public void registerWithNewUser() {

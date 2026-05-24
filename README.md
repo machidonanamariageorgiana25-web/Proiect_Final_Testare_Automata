@@ -1,9 +1,12 @@
 # Proiect Final - Testare Automata ParaBank
 
-##Testare UI:** Selenium WebDriver
-##Testare API:** REST Assured
-##Rulare teste:** TestNG
-##Arhitectura:** Page Object Model (POM)
+Testare UI: Selenium WebDriver
+
+Testare API: REST Assured
+
+Rulare teste:TestNG
+
+Arhitectura: Page Object Model (POM)
 
 Structura Proiectului
 
