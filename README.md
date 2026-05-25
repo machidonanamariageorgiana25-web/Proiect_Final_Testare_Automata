@@ -18,26 +18,26 @@ Utilitare: WebDriverManager , Lombok
 Structura Proiectului
 ```
 src/main/java/org.example/
-├── pages/                  # Clasele Page Object 
-│   ├── BasePage.java      # Clasa părinte 
+├── pages/                  Clasele Page Object 
+│   ├── BasePage.java       Clasa părinte 
 │   ├── LoginPage.java
 │   ├── NewAccountPage.java
 │   ├── RegisterPage.java
 │   ├── RequestLoanPage.java
 │   └── UpdateInfoPage.java
-└── utils/                 # Clase utilitare 
-    ├── ConfigReader.java  # Citirea fișierelor de configurare
-    ├── DriverFactory.java # Inițializarea și managementul WebDriver
-    └── WaitUtils.java     # Metode pentru așteptări explicite/implicite
+└── utils/                   Clase utilitare 
+    ├── ConfigReader.java    Citirea fișierelor de configurare
+    ├── DriverFactory.java   Inițializarea și inchiderea WebDriver-ului
+    └── WaitUtils.java       Metode pentru așteptări explicite/implicite
     src/test/
 ├── java/
-│   ├── baseTest/          # Clasele părinte (setup/teardown pentru UI și API)
-│   ├── config/            # Gestionarea configurărilor de test
-│   ├── data/              # Clase cu date de test 
-│   ├── tests/             # Clasele efective de test 
-│   └── utils/             # Utilitare specifice testelor (ex: ScreenshotUtils)
+│   ├── baseTest/            Clasele părinte (setup/teardown pentru UI și API)
+│   ├── config/              Gestionarea configurărilor de test
+│   ├── data/                Clase cu date de test 
+│   ├── tests/               Clasele efective de test 
+│   └── utils/               Utilitare specifice testelor  ScreenshotUtils
 └── resources/
-    └── tests.xml          # Suita TestNG care orchestrează execuția
+    └── tests.xml            Suita TestNG care orchestrează execuția
 ```
    
 
