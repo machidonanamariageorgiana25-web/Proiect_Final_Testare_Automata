@@ -1,9 +1,9 @@
 # Proiect Final - Testare Automata Aplicatia ParaBank
-- Parabank: https://parabank.parasoft.com/
+Parabank: https://parabank.parasoft.com/
 
 Proiectul utilizează următoarele tehnologii definite în pom.xml:
 
-Core: Java 25
+Limbaj: Java 
 
 UI Testing: Selenium Java 
 
@@ -11,7 +11,7 @@ API Testing: RestAssured
 
 Test Framework: TestNG 
 
-Raportare: * Allure 
+Raportare:  Allure 
 
 Utilitare: WebDriverManager , Lombok
 
