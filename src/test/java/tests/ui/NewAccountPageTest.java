@@ -1,12 +1,12 @@
 package tests.ui;
 
-import baseTest.BaseTestUI;
+import baseTest.BaseTestUi;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.LoginPage;
 import pages.NewAccountPage;
 
-public class NewAccountPageTest extends BaseTestUI {
+public class NewAccountPageTest extends BaseTestUi {
     @Test
     public void addBankAccountToUser () {
         LoginPage loginPage = new LoginPage(driver);

@@ -1,19 +1,25 @@
 package utils;
 
-import java.io.FileInputStream;
+import java.io.InputStream;
 import java.util.Properties;
 
 public class ConfigReader {
 
-    private static Properties properties;
+    private static Properties properties = new Properties();
 
     static {
-        properties = new Properties();
-        try {
-            FileInputStream file = new FileInputStream("config.properties");
-            properties.load(file);
+        try (InputStream input = ConfigReader.class
+                .getClassLoader()
+                .getResourceAsStream("config.properties")) {
+
+            if (input == null) {
+                throw new RuntimeException("config.properties NOT FOUND in resources!");
+            }
+
+            properties.load(input);
+
         } catch (Exception e) {
-            e.printStackTrace();
+            throw new RuntimeException("Failed to load config.properties", e);
         }
     }
 
@@ -21,5 +27,3 @@ public class ConfigReader {
         return properties.getProperty(key);
     }
 }
-
-

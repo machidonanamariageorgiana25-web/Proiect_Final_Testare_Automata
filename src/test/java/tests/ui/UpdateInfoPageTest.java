@@ -1,12 +1,12 @@
 package tests.ui;
 
-import baseTest.BaseTestUI;
+import baseTest.BaseTestUi;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.LoginPage;
 import pages.UpdateInfoPage;
 
-    public class UpdateInfoPageTest extends BaseTestUI {
+    public class UpdateInfoPageTest extends BaseTestUi {
 
         @Test
         public void testUpdate() {
