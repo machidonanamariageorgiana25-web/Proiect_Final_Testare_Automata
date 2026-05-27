@@ -37,7 +37,7 @@ src/main/java/org.example/
 │   ├── tests/               Clasele efective de test 
 │   └── utils/               Utilitare specifice testelor  ScreenshotUtils
 └── resources/
-    └── tests.xml            Suita TestNG care orchestrează execuția
+    └── tests.xml            Suita TestNG care ruleaza execuția testelor
 ```
    
 
